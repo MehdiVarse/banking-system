@@ -10,8 +10,8 @@
  *
  * Dependencies:
  * <ul>
- *   <li>✅ Depends on Application</li>
- *   <li>❌ Should NOT depend directly on Infrastructure or Domain</li>
+ *   <li> Depends on Application</li>
+ *   <li> Should NOT depend directly on Infrastructure or Domain</li>
  * </ul>
  */
 package ir.varse.presentation;
